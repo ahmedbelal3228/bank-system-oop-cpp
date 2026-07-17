@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Bank System",
+            "type": "shell",
+            "command": "/bin/zsh",
+            "args": [
+                "-lc",
+                "mkdir -p build && clang++ -std=c++17 01_main_BS.cpp Libraries/01_StringLibrary/clsString.cpp -I. -I./Core -I./Models -I./Input -I./Screens/Main -I./Screens/Clients -I./Screens/Login -I./Screens/Transactions -I./Screens/Users -I./Libraries/01_StringLibrary -I./Libraries/02_UtilLibrary -I./Libraries/03_DateLibrary -I./Libraries/04_InputValidationLibrary -I/opt/homebrew/opt/libsodium/include -L/opt/homebrew/opt/libsodium/lib -lsodium -o build/bank_system"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder:01 Bank System OOP}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
