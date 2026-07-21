@@ -13,6 +13,7 @@
 #include "clsUsersMainScreen.h"
 #include "global.h"
 #include "clsLoginRegisterScreen.h"
+#include "clsCurrencyMenuScreen.h"
 
 using namespace std;
 
@@ -30,7 +31,8 @@ private:
         transactions = 6,
         manageUsers = 7,
         showLoginRegisters = 8,
-        exit = 9
+        currencyExchange = 9,
+        exit
     };
 
     // * * * * * * * * * * * * * * * * * * * * * * * * *
@@ -88,6 +90,11 @@ private:
             _goBackToMainMenu();
             break;
 
+        case enMainMenuOptions::currencyExchange:
+            _clearScreen();
+            _showCurrencyExchangeScreen();
+            break;
+
         case enMainMenuOptions::exit:
             _clearScreen();
             _showLogoutScreen();
@@ -132,7 +139,8 @@ private:
         cout << "\t[6] Transactions\n";
         cout << "\t[7] Manage Users\n";
         cout << "\t[8] Show Login Registers\n";
-        cout << "\t[9] Exit\n";
+        cout << "\t[9] Currency Exchange\n";
+        cout << "\t[10] Exit\n";
         cout << "===========================================\n";
     }
 
@@ -189,6 +197,12 @@ private:
 
         _clearScreen();
         currentUser = clsUser::_getEmptyUserOjbect();
+    }
+
+    // ____________________________________________
+    static void _showCurrencyExchangeScreen()
+    {
+        clsCurrencyMenuScreen::launchCurrencyMenu();
     }
 
     // ____________________________________________

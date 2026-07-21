@@ -213,7 +213,7 @@ public:
     }
 
     // ____________________________________________
-    static vector<clsCurrency> tCurrencyList()
+    static vector<clsCurrency> getCurrencyList()
     {
         return _loadCurrencyDataFromFile();
     }

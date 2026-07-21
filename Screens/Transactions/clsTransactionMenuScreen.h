@@ -25,10 +25,10 @@ private:
         mainMenu
     };
 
-    static void _handleTransactionMenuOption(enTransactionsMenuOption enTransactionOption)
+    static void _handleTransactionMenuOption(enTransactionsMenuOption enTransactionUserChoice)
     {
 
-        switch (enTransactionOption)
+        switch (enTransactionUserChoice)
         {
         case enTransactionsMenuOption::deposit:
             _clearScreen();
@@ -107,8 +107,8 @@ private:
         short firstOption = static_cast<short>(enTransactionsMenuOption::deposit);
         short lastOption = static_cast<short>(enTransactionsMenuOption::mainMenu);
         string message = "Enter your choice: [1-" + to_string(lastOption) + "]: ";
-        short enTransactionUserOption = clsInputValidation::readShortNumBetween(message, firstOption, lastOption);
-        return enTransactionUserOption;
+        short transactionUserOptionNum = clsInputValidation::readShortNumBetween(message, firstOption, lastOption);
+        return transactionUserOptionNum;
     }
 
     // ____________________________________________
@@ -147,7 +147,7 @@ public:
             return;
 
         _showTransactionMenuOptions();
-        enTransactionsMenuOption enTransactionOption = static_cast<enTransactionsMenuOption>(_readTransactionMenuOption());
-        _handleTransactionMenuOption(enTransactionOption);
+        enTransactionsMenuOption enTransactionUserChoice = static_cast<enTransactionsMenuOption>(_readTransactionMenuOption());
+        _handleTransactionMenuOption(enTransactionUserChoice);
     }
 };
