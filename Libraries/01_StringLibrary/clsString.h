@@ -46,7 +46,8 @@ public:
     static void convertStringToLower(std::string &s);
     void convertStringToLower();
     // ________________________________________________________________________________________
-
+    static std::string convertStringToUpper(const std::string &s);
+    std::string convertStringToUpper();
     // ________________________________________________________________________________________
     static std::string replaceWord(const std::string &inputString, const std::string &targetWord, const std::string &replacementWord, bool matchCase = false);
     std::string replaceWord(const std::string &targetWord, const std::string &replacementWord, bool matchCase = false);

@@ -27,6 +27,22 @@ void clsString::convertStringToLower()
 }
 
 // ________________________________________________________________________________________
+std::string clsString::convertStringToUpper(const std::string &s)
+{
+    std::string newString = s;
+    for (char &c : newString)
+    {
+        c = toupper(c);
+    }
+    return newString;
+}
+
+std::string clsString::convertStringToUpper()
+{
+    return convertStringToUpper(_Value);
+}
+
+// ________________________________________________________________________________________
 
 // ________________________________________________________________________________________
 // * Counts the number of words in the input string separated by the given delimiter.
