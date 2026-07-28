@@ -4,6 +4,8 @@
 #include "clsScreen.h"
 #include "clsInputValidation.h"
 #include "clsCurrencyListScreen.h"
+#include "clsFindCurrencyScreen.h"
+#include "clsUpdateCurrencyScreen.h"
 using namespace std;
 
 class clsCurrencyMenuScreen : protected clsScreen
@@ -84,15 +86,13 @@ class clsCurrencyMenuScreen : protected clsScreen
     // ____________________________________________
     static void _showFindCurrencyScreen()
     {
-        // call from clsCurrencyScreen
-        cout << "\nCurrency list screen will be here\n";
+        clsFindCurrencyScreen::showFindCurrencyScreen();
     }
 
     // ____________________________________________
     static void _showUpdateCurrencyScreen()
     {
-        // call from its class
-        cout << "\nCurrency list screen will be here\n";
+        clsUpdateCurrencyScreen::showUpdateCurrencyScreen();
     }
 
     static void _showCurrencyCalculatorScreen()

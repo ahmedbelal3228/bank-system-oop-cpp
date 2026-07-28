@@ -10,17 +10,6 @@ string CURRENCY_FILE_NAME = "Data/Currencies.txt";
 string CURRENCY_SEP = "#//#";
 class clsCurrency
 {
-    /*
-    what should the currency has :
-    1. _mode W
-    2. country R
-    3. code  R
-    4. rate W
-
-
-    Line example :
-    Egypt#//#EGP#//#Egyptian Pound#//#24.591999
-    */
 
 private:
     enum enMode
@@ -114,7 +103,7 @@ private:
         {
             if (c.getcurrencyCode() == getcurrencyCode())
             {
-                c = *this;
+                c._rate = _rate;
                 break;
             }
         }

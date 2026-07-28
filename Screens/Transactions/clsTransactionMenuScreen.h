@@ -104,10 +104,10 @@ private:
     static short _readTransactionMenuOption()
     {
 
-        short firstOption = static_cast<short>(enTransactionsMenuOption::deposit);
-        short lastOption = static_cast<short>(enTransactionsMenuOption::mainMenu);
-        string message = "Enter your choice: [1-" + to_string(lastOption) + "]: ";
-        short transactionUserOptionNum = clsInputValidation::readShortNumBetween(message, firstOption, lastOption);
+        short firstOptionNum = static_cast<short>(enTransactionsMenuOption::deposit);
+        short lastOptionNum = static_cast<short>(enTransactionsMenuOption::mainMenu);
+        string message = "Enter your choice: [1-" + to_string(lastOptionNum) + "]: ";
+        short transactionUserOptionNum = clsInputValidation::readShortNumBetween(message, firstOptionNum, lastOptionNum);
         return transactionUserOptionNum;
     }
 
